@@ -1,0 +1,5 @@
+{
+  "name": "Atomic Bond Visualizer",
+  "description": "An interactive 3D visualization of Hydrogen and Oxygen atoms forming a water molecule, demonstrating electron cloud merging and covalent bonding.",
+  "requestFramePermissions": []
+}
